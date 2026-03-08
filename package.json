@@ -1,0 +1,29 @@
+{
+  "name": "rover-navigation",
+  "version": "1.0.0",
+  "description": "ISRO Rover Navigation Simulator - Digital Back Office Assignment",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "install-client": "cd client && npm install",
+    "build-client": "cd client && npm run build"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.3",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["rover", "navigation", "isro", "simulation", "mern"],
+  "author": "Digital Back Office Assignment",
+  "license": "MIT"
+}
